@@ -1,11 +1,20 @@
-TITLE-ABS-KEY(
-("phase-field" OR "phase field" OR "TDGL" OR "Ginzburg-Landau")
-W/5
-("ferroelectric" OR "piezoceramic" OR "piezoelectric")
+TITLE-ABS-KEY (
+(
+"phase-field" OR "phase field" OR "time-dependent Ginzburg-Landau" OR "time dependent Ginzburg Landau"
+OR TDGL OR "Landau-Ginzburg-Devonshire" OR "Landau Ginzburg Devonshire" OR LGD
+OR ( continuum W/3 ( model* OR simulat* ) )
+)
 AND
-("polarization" OR "domain" OR "switching" OR "reversal" OR "evolution")
+(
+polarization OR domain* OR switch* OR ferroelastic*
+OR skyrmion* OR meron* OR vortex OR vortices OR "flux closure"
+OR "wake-up" OR imprint* OR fatigue
+)
 AND
-("lead-free" OR "KNN" OR "BNT" OR "BCTZ" OR "HfO2" OR "Hf0.5Zr0.5O2" OR "HZO" OR "fluorite")
-AND
-("atomistic" OR "first-principles" OR "DFT" OR "molecular dynamics" OR "multiscale" OR "mesoscale")
+(
+ferroelectric* OR HfO2 OR ZrO2 OR HZO OR "hafnium oxide" OR "zirconium oxide" OR fluorite*
+OR "van der Waals" OR "2D ferroelectric" OR "two-dimensional ferroelectric"
+OR In2Se3 OR CuInP2S6 OR "sliding ferroel" OR moire
+OR perovskite* OR BaTiO3 OR PZT OR "lead zirconate titanate"
+)
 )
