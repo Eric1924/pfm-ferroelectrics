@@ -1,0 +1,11 @@
+TITLE-ABS-KEY(
+("phase-field" OR "phase field" OR "TDGL" OR "Ginzburg-Landau")
+W/5
+("ferroelectric" OR "piezoceramic" OR "piezoelectric")
+AND
+("polarization" OR "domain" OR "switching" OR "reversal" OR "evolution")
+AND
+("lead-free" OR "KNN" OR "BNT" OR "BCTZ" OR "HfO2" OR "Hf0.5Zr0.5O2" OR "HZO" OR "fluorite")
+AND
+("atomistic" OR "first-principles" OR "DFT" OR "molecular dynamics" OR "multiscale" OR "mesoscale")
+)
